@@ -1,4 +1,0 @@
-{
-  "severity": "medium",
-  "team": "backend"
-}
