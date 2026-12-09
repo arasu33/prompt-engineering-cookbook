@@ -1,0 +1,4 @@
+Count words in the string below and return only the integer.
+String: The quick brown fox jumps over the lazy dog
+Return format: Just the number.
+Return ONLY compact valid JSON.

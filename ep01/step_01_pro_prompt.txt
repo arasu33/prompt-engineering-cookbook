@@ -1,0 +1,5 @@
+{
+"task": "summarize",
+"input": "A robot paints until the canvas fills completely."
+}
+Return ONLY compact valid JSON.

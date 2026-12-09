@@ -1,0 +1,72 @@
+{
+  "episode": 1,
+  "topic": "How LLMs Read Prompts: Tokens, Context Windows & Truncation",
+  "ig_keyword": "TOKENS",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep01",
+  "step_count": 7,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Token Budget Awareness",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Always check token limits before generating long responses to prevent data loss."
+    },
+    {
+      "step": 2,
+      "title": "Token Counting Basics",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Always structure prompts as compact JSON objects with lowercase keys. This ensures the model receives clear, unambiguous instructions without wasting token budget on unnecessary prose."
+    },
+    {
+      "step": 3,
+      "title": "Predict Length Impact",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Output limits cut answers mid-sentence."
+    },
+    {
+      "step": 4,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Strict schemas prevent unstructured text errors."
+    },
+    {
+      "step": 5,
+      "title": "Delimiter Isolation",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Properly isolating delimiters ensures that the model can accurately parse and process different parts of the input without confusion."
+    },
+    {
+      "step": 6,
+      "title": "Verification Contracts",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Contracts ensure output matches logical expectations."
+    },
+    {
+      "step": 7,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Enforce schema on multi-task inputs to prevent format collapse."
+    }
+  ]
+}

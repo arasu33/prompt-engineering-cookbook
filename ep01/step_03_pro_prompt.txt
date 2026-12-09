@@ -1,0 +1,3 @@
+Explain why tokens matter. Input: Tokens are basic units models
+process. Too few limit input. Too many truncate context. Output
+must be short.

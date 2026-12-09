@@ -1,0 +1,4 @@
+Input: ["list apples", "poem rain", "calc 5+5"]
+Output must be valid JSON array of objects with keys: task_type and
+result.
+Example: [{"task_type": "list", "result": ["apple"]}]

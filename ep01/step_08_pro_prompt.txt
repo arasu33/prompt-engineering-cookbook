@@ -1,0 +1,6 @@
+def chat_api(user_text):
+if not user_text: return {'error': 'empty'}
+prompt = f"Summarize: {user_text}"
+response = call_llm(prompt)
+assert len(response) > 0
+return {'summary': response}

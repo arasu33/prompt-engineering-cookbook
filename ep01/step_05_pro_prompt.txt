@@ -1,0 +1,5 @@
+{
+"text": "John is 30 years old",
+"delimiter": "="
+}
+Return ONLY compact valid JSON.

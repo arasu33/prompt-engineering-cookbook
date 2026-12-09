@@ -1,0 +1,1 @@
+Tokens define the processing capacity of AI models. Insufficient tokens restrict input length, while excessive tokens cause truncation, limiting context retention.

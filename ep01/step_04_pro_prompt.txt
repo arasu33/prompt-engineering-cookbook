@@ -1,0 +1,4 @@
+Return a JSON object with key "items" containing an array of
+exactly 3 fruit strings.
+Input: apple, banana, cherry
+Output must be raw JSON only.
