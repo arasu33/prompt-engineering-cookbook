@@ -1,0 +1,4 @@
+System: Handle empty input safely.
+User: Text is null or empty.
+Action: Return {status: 'empty', message: 'No data'}.
+Return ONLY compact valid JSON.

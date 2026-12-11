@@ -1,0 +1,3 @@
+System: Process these tasks strictly in order.
+User: Task A: Buy milk. Task B: Call mom.
+Constraint: Output JSON only with keys 'a' and 'b'.

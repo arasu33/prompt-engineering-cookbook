@@ -1,0 +1,2 @@
+System: Output JSON only, no filler. User: Extract
+{"code":504,"msg":"timeout"}. Input: Connection timeout occurred.

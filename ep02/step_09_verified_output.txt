@@ -1,0 +1,1 @@
+{"status": "error", "message": "The function 'chat_api' is incomplete as it references an undefined variable 'model'. To make it functional, you must define the 'model' object (e.g., from a library like transformers or langchain) before calling the function."}

@@ -1,0 +1,5 @@
+def chat_api(text):
+prompt = f"System: Be helpful. User: {text}"
+return model.generate(prompt)
+assert isinstance(chat_api('hi'), str)
+Return ONLY compact valid JSON.

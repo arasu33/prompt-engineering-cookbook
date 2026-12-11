@@ -1,0 +1,1 @@
+{"summary": "A cat is sitting on a mat."}

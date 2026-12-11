@@ -1,0 +1,90 @@
+{
+  "episode": 2,
+  "topic": "System vs User Roles & The 3-Part Prompt Frame",
+  "ig_keyword": "SYSTEM",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep02",
+  "step_count": 9,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Text Summary Fails",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Vague prompts invite prose drift instead of structured data."
+    },
+    {
+      "step": 2,
+      "title": "System Role Defines Boundaries",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "System roles lock the output format before user input arrives."
+    },
+    {
+      "step": 3,
+      "title": "Three-Part Frame Passes Checks",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Structured frames guarantee schema compliance and deterministic output."
+    },
+    {
+      "step": 4,
+      "title": "Delimiters Isolate Context",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Delimiters create strict boundaries between instructions and data to prevent confusion."
+    },
+    {
+      "step": 5,
+      "title": "Schemas Enforce Structure",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Schemas force the model to adhere to a specific output structure and data types."
+    },
+    {
+      "step": 6,
+      "title": "Verification Contracts Ensure Reliability",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Verification contracts validate output against strict criteria like line count and topic."
+    },
+    {
+      "step": 7,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Strict ordering prevents context collapse when multiple intents collide."
+    },
+    {
+      "step": 8,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_08_system_prompt.txt",
+      "pro_prompt_file": "step_08_pro_prompt.txt",
+      "verified_output_file": "step_08_verified_output.txt",
+      "verifier_file": "verify_step_08.py",
+      "takeaway": "Explicit null handling prevents the model from hallucinating content."
+    },
+    {
+      "step": 9,
+      "title": "Production Python API Integration",
+      "system_prompt_file": "step_09_system_prompt.txt",
+      "pro_prompt_file": "step_09_pro_prompt.txt",
+      "verified_output_file": "step_09_verified_output.txt",
+      "verifier_file": "verify_step_09.py",
+      "takeaway": "Encapsulating prompts in functions ensures safe, repeatable API calls."
+    }
+  ]
+}

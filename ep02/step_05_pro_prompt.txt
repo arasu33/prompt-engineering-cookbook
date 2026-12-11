@@ -1,0 +1,4 @@
+System: Output strict JSON.
+User: Weather for London.
+Schema: {"city": "London", "temp": 15}
+Output: {"city":"London","temp":15}

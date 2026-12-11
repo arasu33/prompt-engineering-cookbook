@@ -1,0 +1,6 @@
+System: Write 4 lines.
+User: Poem about rain.
+Contract: Lines=4, Topic=rain
+Output: Rain falls down. Wet ground shines. Clouds look grey. Birds
+hide away.
+Return ONLY compact valid JSON.
