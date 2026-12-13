@@ -1,0 +1,3 @@
+Return ONLY a JSON object with keys 'name' and 'preference'.
+Example: {"name": "Whiskers", "preference": "fish"}. Use triple
+backticks for code block.

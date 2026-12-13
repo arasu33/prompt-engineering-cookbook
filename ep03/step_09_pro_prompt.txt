@@ -1,0 +1,5 @@
+{
+"role": "api_handler",
+"input_type": "structured_json",
+"enforce_delimiters": true
+}

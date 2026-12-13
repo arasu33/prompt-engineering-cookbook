@@ -1,0 +1,7 @@
+{
+"schema": {
+"required": ["location"]
+},
+"input": null
+}
+Return ONLY compact valid JSON.

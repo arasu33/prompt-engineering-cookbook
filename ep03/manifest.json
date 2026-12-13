@@ -1,0 +1,90 @@
+{
+  "episode": 3,
+  "topic": "Delimiters That Prevent Instruction Blending",
+  "ig_keyword": "TAGS",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep03",
+  "step_count": 9,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Embedding Fails",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Raw text allows hidden rules to bleed into output."
+    },
+    {
+      "step": 2,
+      "title": "Delimiter Mechanism Revealed",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Tags create hard walls separating data from rules."
+    },
+    {
+      "step": 3,
+      "title": "Core Contract Locked",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Schema constraints lock the output to safe data."
+    },
+    {
+      "step": 4,
+      "title": "Schema Enforcement via Delimiters",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Delimiters force schema compliance by isolating data from narrative."
+    },
+    {
+      "step": 5,
+      "title": "Sentinel Injection for Context Separation",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Sentinels isolate instruction context from historical noise effectively."
+    },
+    {
+      "step": 6,
+      "title": "Deterministic AST Validation",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "AST validation ensures strict type adherence and key ordering."
+    },
+    {
+      "step": 7,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Delimiters isolate tasks even when inputs are chaotic or contradictory."
+    },
+    {
+      "step": 8,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_08_system_prompt.txt",
+      "pro_prompt_file": "step_08_pro_prompt.txt",
+      "verified_output_file": "step_08_verified_output.txt",
+      "verifier_file": "verify_step_08.py",
+      "takeaway": "Schema guards ensure the system handles missing data without breaking."
+    },
+    {
+      "step": 9,
+      "title": "Production API Integration",
+      "system_prompt_file": "step_09_system_prompt.txt",
+      "pro_prompt_file": "step_09_pro_prompt.txt",
+      "verified_output_file": "step_09_verified_output.txt",
+      "verifier_file": "verify_step_09.py",
+      "takeaway": "Production APIs must validate inputs before passing them to the model."
+    }
+  ]
+}

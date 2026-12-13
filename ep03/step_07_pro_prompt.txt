@@ -1,0 +1,6 @@
+{
+"task": "analyze_code",
+"code_block": "def hello(): print(1)",
+"ignore_text": "story about a cat"
+}
+Return ONLY compact valid JSON.

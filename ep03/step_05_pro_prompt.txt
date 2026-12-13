@@ -1,0 +1,3 @@
+<SYS> Build a bridge plan </SYS>. <SYS> Output JSON only </SYS>.
+Example: {"type": "bridge", "material": "steel"}. Do not output
+text outside code blocks.

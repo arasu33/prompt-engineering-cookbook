@@ -1,0 +1,2 @@
+Return JSON with keys 'temp', 'wind', 'rain' as integers. Example:
+{"temp": 20, "wind": 5, "rain": 10}. No text outside code block.
