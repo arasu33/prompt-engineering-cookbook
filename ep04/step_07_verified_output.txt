@@ -1,0 +1,17 @@
+{
+  "status": "mixed",
+  "result": [
+    {
+      "input": null,
+      "state": "missing"
+    },
+    {
+      "input": "",
+      "state": "missing"
+    },
+    {
+      "input": "valid_text",
+      "state": "processed"
+    }
+  ]
+}

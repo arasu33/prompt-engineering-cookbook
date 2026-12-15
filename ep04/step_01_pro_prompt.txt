@@ -1,0 +1,1 @@
+Output: The sky appears blue because of Rayleigh scattering.

@@ -1,0 +1,8 @@
+def chat_api(prompt):
+try:
+result = {"status": "ok", "data": prompt}
+except Exception as e:
+logging.error(f"API Error: {e}")
+result = {"status": "error", "data": str(e)}
+return result
+Input: def chat_api(prompt): return {"status": "ok", "data": prompt}

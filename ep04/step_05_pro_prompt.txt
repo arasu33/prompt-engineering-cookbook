@@ -1,0 +1,3 @@
+List three colors for item 12345 with zero creativity.
+["red", "blue", "green"]
+Return ONLY compact valid JSON.

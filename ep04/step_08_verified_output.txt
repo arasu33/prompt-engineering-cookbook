@@ -1,0 +1,1 @@
+{"status": "ok", "data": "def chat_api(prompt): return {\"status\": \"ok\", \"data\": prompt}"}

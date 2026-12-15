@@ -1,0 +1,81 @@
+{
+  "episode": 4,
+  "topic": "Temperature, Seed & Stop Sequences for Repeatable Runs",
+  "ig_keyword": "TEMP",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep04",
+  "step_count": 8,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Deterministic Seed Run",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Fixed seeds guarantee exact same output every single time."
+    },
+    {
+      "step": 2,
+      "title": "Core Contract Validation",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Strict contracts ensure reliable, repeatable system behavior always."
+    },
+    {
+      "step": 3,
+      "title": "Schema Delimiters for Structure",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "XML delimiters force the model to output structured data blocks reliably."
+    },
+    {
+      "step": 4,
+      "title": "Stop Sequences for Precision",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Stop sequences prevent the model from generating unwanted trailing text after JSON."
+    },
+    {
+      "step": 5,
+      "title": "Temperature for Consistency",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Low temperature ensures the model produces consistent, repeatable outputs across runs."
+    },
+    {
+      "step": 6,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Multi-input handling requires strict schema enforcement to prevent context leakage between distinct tasks within a single response generation cycle."
+    },
+    {
+      "step": 7,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Robust APIs must explicitly define behavior for null or empty inputs to maintain stability and predictable responses under all data conditions."
+    },
+    {
+      "step": 8,
+      "title": "Production Python API Integration",
+      "system_prompt_file": "step_08_system_prompt.txt",
+      "pro_prompt_file": "step_08_pro_prompt.txt",
+      "verified_output_file": "step_08_verified_output.txt",
+      "verifier_file": "verify_step_08.py",
+      "takeaway": "Production integration requires wrapping core logic with proper error handling and structured logging for maintainability and observability."
+    }
+  ]
+}

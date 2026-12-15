@@ -1,0 +1,3 @@
+Describe item 12345 features then STOP immediately.
+{"id": 12345, "name": "widget"}
+Return ONLY compact valid JSON.

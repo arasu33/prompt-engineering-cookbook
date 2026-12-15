@@ -1,0 +1,3 @@
+Analyze item 12345 and return ONLY valid JSON wrapped in <response>
+tags.
+{"product": "widget", "rating": 5}

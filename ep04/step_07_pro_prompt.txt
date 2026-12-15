@@ -1,0 +1,3 @@
+Handle inputs: [null, "", "valid_text"]. Output JSON with keys:
+status, result. Use 'missing' for null/empty and 'processed' for
+valid text.
