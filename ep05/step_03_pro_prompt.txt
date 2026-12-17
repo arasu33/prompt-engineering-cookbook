@@ -1,0 +1,2 @@
+Output ONLY valid JSON. NO markdown. NO explanations. Input:
+{"text": "John Doe john@example.com"}

@@ -1,0 +1,8 @@
+{
+"action": "reverse_text",
+"input": "hello world"
+}
+{invalid}
+{
+"action": "reverse_text",
+"input": "a very long sentence that exceeds the maximum allowed

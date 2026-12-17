@@ -1,0 +1,4 @@
+{
+"action": "reverse_text",
+"input": "dnellaxe elppom eht htaedxe taht ecnetnes gnol yrev a"
+}

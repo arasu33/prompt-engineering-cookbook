@@ -1,0 +1,4 @@
+Analyze this JSON strictly. Input: {"user": null, "query": "",
+"items": []}. Output valid UTF-8 JSON only. Schema requires
+non-null user and at least one item. If invalid, return error
+object.

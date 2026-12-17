@@ -1,0 +1,72 @@
+{
+  "episode": 5,
+  "topic": "Negative Constraints, Word Budgets & Explicit Unknowns",
+  "ig_keyword": "LIMIT",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep05",
+  "step_count": 7,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Synthetic Input Guarding",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Always validate input size and structure before processing to prevent resource exhaustion or logic errors."
+    },
+    {
+      "step": 2,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Typed keys stop prose drift and enforce structure."
+    },
+    {
+      "step": 3,
+      "title": "Negative Constraint Enforcement",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Explicit negative constraints prevent common formatting errors like markdown blocks."
+    },
+    {
+      "step": 4,
+      "title": "Word Budget Verification",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Word budgets force the model to prioritize essential information over filler text."
+    },
+    {
+      "step": 5,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Always validate input schema before processing to prevent silent failures in production pipelines."
+    },
+    {
+      "step": 6,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Implement strict word budgets and null guards to maintain system stability under heavy load."
+    },
+    {
+      "step": 7,
+      "title": "Production Python API Integration",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Wrap API logic in assertions to ensure deterministic behavior and clean error handling."
+    }
+  ]
+}

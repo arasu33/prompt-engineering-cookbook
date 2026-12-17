@@ -1,0 +1,3 @@
+Input: 'The quick brown fox jumps over the lazy dog.' + filler. Max
+50 words. If input exceeds budget, return truncated summary. Reject
+any null values found in parsed JSON fields immediately.

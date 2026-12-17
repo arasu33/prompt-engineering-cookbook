@@ -1,0 +1,3 @@
+API Input: {"name": "Alice", "score": 100}. Validate JSON schema
+first. Assert score is integer between 0-100. Return strict JSON
+response with status and data fields only.
