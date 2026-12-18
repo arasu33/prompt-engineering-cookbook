@@ -1,0 +1,72 @@
+{
+  "episode": 9,
+  "topic": "Few-Shot Formatting with Normal & Edge-Case Examples",
+  "ig_keyword": "FEWSHOT",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep09",
+  "step_count": 7,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Text Summary Fails",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Explicit schema prevents prose drift."
+    },
+    {
+      "step": 2,
+      "title": "Sentinel Value Handling",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Injecting unique sentinel tokens allows the model to handle structural anomalies safely while preserving strict output schemas."
+    },
+    {
+      "step": 3,
+      "title": "Schema Validation Enforced",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Schema constraints ensure type safety."
+    },
+    {
+      "step": 4,
+      "title": "Delimiter Isolation for Schema",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Delimiters prevent instruction leakage into data fields."
+    },
+    {
+      "step": 5,
+      "title": "Constrained Schema Enforcement",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Explicit schemas reduce hallucination and enforce structure."
+    },
+    {
+      "step": 6,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Isolate mixed data types into a rigid schema to prevent semantic merging errors."
+    },
+    {
+      "step": 7,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Define explicit fallback behaviors for null inputs to maintain deterministic output structures."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Output JSON {"status": "error", "code": 502}. Input: GET /users
+failed with 502 Bad Gateway after retrying twice.

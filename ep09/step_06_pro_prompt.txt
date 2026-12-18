@@ -1,0 +1,3 @@
+Parse input: ["apple", "banana", {"id": 1}, "car", "dog"]. Output
+strict JSON: {"count": int, "items": [{"name": str, "type":
+"str"}]}. No markdown.

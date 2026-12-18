@@ -1,0 +1,3 @@
+Output JSON {"status": "error", "code": <number>, "field":
+<string>}. Input: POST /orders failed with 400 Bad Request due to
+missing field.

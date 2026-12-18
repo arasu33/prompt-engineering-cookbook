@@ -1,0 +1,5 @@
+Input Data: null
+Rule: If input is null, return {"status": "empty", "message": "No
+data provided"}
+Output Schema: {"status": str, "message": str}
+Return ONLY compact valid JSON.

@@ -1,0 +1,1 @@
+{"error": "Missing input data. Please provide the text or JSON content within the {data} placeholder to extract entities."}

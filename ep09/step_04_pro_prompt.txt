@@ -1,0 +1,6 @@
+Extract entities from:
+```json
+{data}
+```
+Return strict JSON only.
+No markdown wrappers allowed.

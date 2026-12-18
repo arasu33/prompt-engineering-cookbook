@@ -1,0 +1,1 @@
+{"count": 5, "items": [{"name": "apple", "type": "str"}, {"name": "banana", "type": "str"}, {"name": "id", "type": "int"}, {"name": "car", "type": "str"}, {"name": "dog", "type": "str"}]}

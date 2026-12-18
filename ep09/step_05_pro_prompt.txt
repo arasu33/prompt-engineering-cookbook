@@ -1,0 +1,5 @@
+Output ONLY:
+{"id": int, "val": str}
+Ignore extra fields.
+Strict schema compliance required.
+Return ONLY compact valid JSON.
