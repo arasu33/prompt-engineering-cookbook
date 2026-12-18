@@ -1,0 +1,81 @@
+{
+  "episode": 8,
+  "topic": "Typed Extraction with JSON Schema & Enums",
+  "ig_keyword": "SCHEMA",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep08",
+  "step_count": 8,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Text Drift",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Unconstrained text drift breaks parsers."
+    },
+    {
+      "step": 2,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Schema bounds prevent integer drift."
+    },
+    {
+      "step": 3,
+      "title": "Delimited Schema Injection",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "XML delimiters isolate schema constraints from external noise effectively."
+    },
+    {
+      "step": 4,
+      "title": "Enum Constraint Enforcement",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Explicit enums prevent invalid state propagation in extracted data."
+    },
+    {
+      "step": 5,
+      "title": "Deterministic Output Contract",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Strict output contracts ensure machine-readable responses without noise."
+    },
+    {
+      "step": 6,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Enforce array structures to handle multiple distinct inputs deterministically."
+    },
+    {
+      "step": 7,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Define nullable types in schema to safely handle missing or null inputs."
+    },
+    {
+      "step": 8,
+      "title": "Production API Integration Recap",
+      "system_prompt_file": "step_08_system_prompt.txt",
+      "pro_prompt_file": "step_08_pro_prompt.txt",
+      "verified_output_file": "step_08_verified_output.txt",
+      "verifier_file": "verify_step_08.py",
+      "takeaway": "Wrap schema validation in API handlers to ensure consistent JSON responses."
+    }
+  ]
+}

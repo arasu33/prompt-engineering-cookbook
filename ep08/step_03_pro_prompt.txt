@@ -1,0 +1,5 @@
+Parse ONLY content inside <data> tags.
+Output valid JSON with keys: id (int), status (string).
+Ignore all text outside these delimiters.
+Sample input: <data>id=101, status=pending</data>
+Ensure no markdown or extra fields.

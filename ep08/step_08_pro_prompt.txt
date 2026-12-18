@@ -1,0 +1,4 @@
+Respond to the input "hello world" by returning a JSON object
+strictly adhering to this schema: {"message": "<reply>"}. The
+<reply> string must be between 4 and 60 words. Do not include
+markdown fences or filler text.

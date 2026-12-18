@@ -1,0 +1,1 @@
+{"message": "Hello! How can I assist you today? Feel free to ask any questions or request help with tasks."}

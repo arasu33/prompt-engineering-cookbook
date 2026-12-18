@@ -1,0 +1,1 @@
+Return JSON {"count":3} ONLY. Input: [apple, orange].

@@ -1,0 +1,4 @@
+Validate 'status' against enum: [pending, shipped, delivered].
+Input sample: id=102, status=shipped.
+Output strict JSON with only 'id' and 'status'.
+Reject any status not in the allowed list immediately.

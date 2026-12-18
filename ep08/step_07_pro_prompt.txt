@@ -1,0 +1,4 @@
+{ "schema": { "type": "object", "properties": { "age": { "type":
+["integer", "null"] }, "name": { "type": ["string", "null"] } } },
+"input": null }
+Return ONLY compact valid JSON.

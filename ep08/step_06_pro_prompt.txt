@@ -1,0 +1,4 @@
+{ "schema": { "type": "object", "properties": { "thoughts": {
+"type": "array", "items": { "type": "string" } } } }, "input":
+["cats hate water", "python is great", "2+2=5"] }
+Return ONLY compact valid JSON.

@@ -1,0 +1,4 @@
+Output ONLY raw JSON object.
+Keys must be exactly 'id' and 'status'.
+Input sample: id=103, status=delivered.
+No markdown, no explanations, no extra fields allowed.
