@@ -1,0 +1,2 @@
+Return JSON {"date": "YYYY-MM-DD", "amount": null} ONLY. Input:
+Date 2023-10-05, Amount null.

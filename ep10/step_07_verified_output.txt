@@ -1,0 +1,5 @@
+{
+  "name": null,
+  "date": null,
+  "error": "Missing required fields: name, date"
+}

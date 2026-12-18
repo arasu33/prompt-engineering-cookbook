@@ -1,0 +1,3 @@
+Create endpoint /api/chat accepting {name, date}. Return JSON with
+parsed fields or error if schema violated. Use strict UTF-8 output
+only.

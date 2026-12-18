@@ -1,0 +1,2 @@
+Output strict JSON only. Schema: {"price": number, "date":
+"YYYY-MM-DD"}. Input: Price: $0.00, Date: 2023-10-05

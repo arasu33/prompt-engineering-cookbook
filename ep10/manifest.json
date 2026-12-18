@@ -1,0 +1,72 @@
+{
+  "episode": 10,
+  "topic": "Handling Messy Inputs: Dates, Currencies & Nulls",
+  "ig_keyword": "NULL",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep10",
+  "step_count": 7,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Date Parsing Fails",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Prose drift breaks strict schema constraints."
+    },
+    {
+      "step": 2,
+      "title": "Core Contract Enforced",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "AST assertions lock schema constraints tight."
+    },
+    {
+      "step": 3,
+      "title": "Schema-Driven Delimiter Injection",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Schema constraints force structured extraction from unstructured text."
+    },
+    {
+      "step": 4,
+      "title": "Null-Safe AST Validation",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "AST validation rejects nulls before they corrupt the data model."
+    },
+    {
+      "step": 5,
+      "title": "Deterministic Contract Enforcement",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Strict contracts guarantee deterministic output for all edge cases."
+    },
+    {
+      "step": 6,
+      "title": "Boundary Null Guard",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Explicit nulls in required fields must trigger errors, preserving data integrity over convenience."
+    },
+    {
+      "step": 7,
+      "title": "Production API Integration",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Production endpoints must return structured errors for schema violations without exposing internal state."
+    }
+  ]
+}

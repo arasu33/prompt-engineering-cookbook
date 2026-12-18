@@ -1,0 +1,4 @@
+Validate input against schema {amount: float|null, date: str}. If
+amount is null and not optional, return error code 400. Do not
+default to zero.
+Return ONLY compact valid JSON.
