@@ -1,0 +1,4 @@
+Generate strict JSON using triple quotes:
+"""
+Analyze this input: Hello world and buy shoes at example.com
+"""

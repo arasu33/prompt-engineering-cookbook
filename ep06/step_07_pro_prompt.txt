@@ -1,0 +1,3 @@
+Input: []
+Output strict JSON: {"items": [], "status": "empty_input", "code":
+400}

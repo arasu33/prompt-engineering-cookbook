@@ -1,0 +1,72 @@
+{
+  "episode": 6,
+  "topic": "Prompt Versioning & 5-Case Regression Checks",
+  "ig_keyword": "DIFF",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep06",
+  "step_count": 7,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Compact JSON Output",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Always specify exact JSON keys to prevent hallucinated text or missing fields in automated pipelines."
+    },
+    {
+      "step": 2,
+      "title": "Schema Enforces Structure",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Regex locks value patterns."
+    },
+    {
+      "step": 3,
+      "title": "Synthetic Data Validation",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Always enforce strict JSON schemas to prevent unstructured text from breaking automated workflows."
+    },
+    {
+      "step": 4,
+      "title": "Delimiters Define Boundaries",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Triple quotes isolate data from instructions for reliable parsing."
+    },
+    {
+      "step": 5,
+      "title": "Schema Locks Output Shape",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Explicit key requirements prevent missing fields in the response."
+    },
+    {
+      "step": 6,
+      "title": "Sentinel Ends Processing",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Sentinel phrases prevent the model from hallucinating extra content."
+    },
+    {
+      "step": 7,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Null guards prevent crashes by defining explicit behavior for empty inputs."
+    }
+  ]
+}

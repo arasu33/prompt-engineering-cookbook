@@ -1,0 +1,4 @@
+Output JSON with keys: product, price
+"""
+Input: Buy running shoes at example.com for 50 dollars
+"""

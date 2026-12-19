@@ -1,0 +1,4 @@
+{
+  "product": "running shoes",
+  "price": 50
+}

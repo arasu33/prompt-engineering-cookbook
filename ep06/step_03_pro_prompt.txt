@@ -1,0 +1,5 @@
+{
+"scenario": "empty_inventory",
+"action": "return_zero_value"
+}
+Return ONLY compact valid JSON.

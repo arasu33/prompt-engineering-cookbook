@@ -1,0 +1,6 @@
+Stop after data:
+"""
+Buy shoes at example.com
+---STOP---
+"""
+Return ONLY compact valid JSON.
