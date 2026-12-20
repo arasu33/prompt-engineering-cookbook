@@ -1,0 +1,5 @@
+Analyze text within triple quotes.
+Input:
+"""I love it but shipping was slow"""
+Output strict JSON with keys status, label, confidence.
+Ensure no markdown or extra text outside the JSON block.

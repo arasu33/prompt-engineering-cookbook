@@ -1,0 +1,5 @@
+Classify input with strict JSON:
+{"status": "success", "label": "neutral", "confidence": 0.42}
+Threshold is 0.8; if below, set status to "review_needed".
+Input: "Maybe okay"
+Output only the JSON object.

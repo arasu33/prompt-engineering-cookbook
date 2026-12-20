@@ -1,0 +1,4 @@
+Output strict JSON matching this schema:
+{"status": "success", "label": "positive", "confidence": 0.95}
+Input text: "Great product"
+Do not add extra keys or markdown formatting.

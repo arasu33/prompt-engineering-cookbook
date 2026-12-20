@@ -1,0 +1,2 @@
+Return JSON {"items": [{"id":"ID1","confidence":"high"}, ...]}.
+Input: ID1 error, ID2 warn, ID3 info, ID4 debug, ID5 trace.

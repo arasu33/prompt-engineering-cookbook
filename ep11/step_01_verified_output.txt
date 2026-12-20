@@ -1,0 +1,1 @@
+{"items": [{"id":"ID1","confidence":"low"},{"id":"ID2","confidence":"medium"},{"id":"ID3","confidence":"high"},{"id":"ID4","confidence":"very_high"},{"id":"ID5","confidence":"ultra_high"}]}

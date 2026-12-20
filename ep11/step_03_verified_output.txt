@@ -1,0 +1,5 @@
+{
+  "status": "success",
+  "label": "sentiment_positive",
+  "confidence": 0.85
+}

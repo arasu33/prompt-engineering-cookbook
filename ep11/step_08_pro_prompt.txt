@@ -1,0 +1,3 @@
+Implement POST /api/chat accepting JSON. Validate input schema
+before classification. Return 200 OK with JSON containing 'result'
+key holding the classified object.

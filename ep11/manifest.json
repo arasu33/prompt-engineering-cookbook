@@ -1,0 +1,81 @@
+{
+  "episode": 11,
+  "topic": "Batch Classification & Confidence Routing Gates",
+  "ig_keyword": "BATCH",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep11",
+  "step_count": 8,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Text Dump Fails",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Unstructured text breaks parsers immediately."
+    },
+    {
+      "step": 2,
+      "title": "Schema Enforces Keys",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Explicit keys stop hallucinated fields."
+    },
+    {
+      "step": 3,
+      "title": "Delimiters Isolate Context",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Triple quotes isolate raw input from instruction logic safely."
+    },
+    {
+      "step": 4,
+      "title": "Schema Enforces Keys",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Explicit schemas prevent hallucinated fields and enforce structure."
+    },
+    {
+      "step": 5,
+      "title": "Confidence Routing Gates",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Routing gates filter low-confidence outputs for manual inspection."
+    },
+    {
+      "step": 6,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Schema isolation prevents cross-contamination in batch processing tasks."
+    },
+    {
+      "step": 7,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Explicit null handling prevents runtime errors and maintains schema integrity."
+    },
+    {
+      "step": 8,
+      "title": "Production API Integration",
+      "system_prompt_file": "step_08_system_prompt.txt",
+      "pro_prompt_file": "step_08_pro_prompt.txt",
+      "verified_output_file": "step_08_verified_output.txt",
+      "verifier_file": "verify_step_08.py",
+      "takeaway": "Secure API design requires strict input validation before model invocation."
+    }
+  ]
+}

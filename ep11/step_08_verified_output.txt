@@ -1,0 +1,6 @@
+{
+  "result": {
+    "status": "ready",
+    "message": "POST /api/chat endpoint implemented. Accepts JSON input, validates schema before classification, and returns 200 OK with a 'result' key containing the classified object."
+  }
+}
