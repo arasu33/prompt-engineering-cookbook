@@ -1,0 +1,1 @@
+{"id":505,"name":"Item 505","price":19.99,"stock":42}

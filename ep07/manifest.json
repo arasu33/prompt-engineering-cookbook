@@ -1,0 +1,72 @@
+{
+  "episode": 7,
+  "topic": "Strict JSON Outputs That Never Break json.loads",
+  "ig_keyword": "JSON",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep07",
+  "step_count": 7,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Text Drift",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Typed keys stop prose drift."
+    },
+    {
+      "step": 2,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Schema locks field names."
+    },
+    {
+      "step": 3,
+      "title": "Deterministic Output",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Strict schema prevents drift."
+    },
+    {
+      "step": 4,
+      "title": "Structured Data Extraction",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Always define an explicit JSON schema with lowercase keys to ensure deterministic output that passes standard parsers."
+    },
+    {
+      "step": 5,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Explicit schema definitions constrain the model to specific data structures and prevent hallucinated fields."
+    },
+    {
+      "step": 6,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Explicit schema rules define safe defaults for null or zero inputs."
+    },
+    {
+      "step": 7,
+      "title": "Production API Integration Recap",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Strict schema validation in API responses prevents client-side parsing errors."
+    }
+  ]
+}

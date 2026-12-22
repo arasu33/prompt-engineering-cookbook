@@ -1,0 +1,7 @@
+{
+"revenue": 0,
+"cost": 0,
+"user_id": null,
+"rule": "return_safe_defaults"
+}
+Return ONLY compact valid JSON.

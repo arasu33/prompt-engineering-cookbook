@@ -1,0 +1,2 @@
+Schema: {"id":int,"name":str,"price":float,"stock":int}. Output
+ONLY valid JSON matching this schema exactly for item 505.

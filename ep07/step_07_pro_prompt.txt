@@ -1,0 +1,8 @@
+{
+"request": "random",
+"schema": {
+"type": "object",
+"properties": {
+"value": {"type": "integer"},
+"text": {"type": "string"}
+}

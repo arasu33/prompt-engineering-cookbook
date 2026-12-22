@@ -1,0 +1,2 @@
+Return strict JSON {"severity":"high","team":"api"}. Input: API 504
+timeout.
