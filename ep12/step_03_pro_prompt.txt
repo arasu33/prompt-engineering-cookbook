@@ -1,0 +1,3 @@
+Generate JSON with 'schema' key listing ['product', 'revenue'].
+Input: Apple|100\nBanana|50
+Enforce exact column order.

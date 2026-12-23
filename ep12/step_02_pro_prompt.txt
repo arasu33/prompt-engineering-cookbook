@@ -1,0 +1,4 @@
+Output valid JSON with a 'table' key containing pipe-delimited rows.
+Input: Name|Age\nAlice|30\nBob|25
+Schema: ["Name", "Age"]
+Count rows exactly 2.

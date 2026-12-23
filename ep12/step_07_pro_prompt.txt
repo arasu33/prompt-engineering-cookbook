@@ -1,0 +1,6 @@
+Implement an async FastAPI endpoint that accepts a CSV string,
+parses it using strict delimiter rules, and returns a JSON object
+with parsed rows. Ensure the code handles missing imports
+gracefully by raising a clear error message if dependencies are not
+installed.
+# Test input: "a,b\n1,2"

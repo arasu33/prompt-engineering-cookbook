@@ -1,0 +1,2 @@
+Render a markdown table. Headers: Name,Age,Role. Row 1:
+John,30,Admin. Verify every line has three pipes to match headers.

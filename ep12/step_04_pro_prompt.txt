@@ -1,0 +1,4 @@
+Validate JSON has 'id', 'name', 'value' keys.
+Input: 1|Alice|100
+Assert types match schema.
+Output strict JSON.

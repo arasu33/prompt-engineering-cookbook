@@ -1,0 +1,5 @@
+Parse the provided CSV string strictly enforcing pipe delimiters
+for column separation. Ignore any comma characters within quoted
+fields or treat them as literal text if unquoted. Return a JSON
+array of objects where each key matches the first row's header
+exactly.

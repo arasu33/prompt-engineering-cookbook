@@ -1,0 +1,12 @@
+{
+  "schema": [
+    {
+      "name": "product",
+      "type": "string"
+    },
+    {
+      "name": "revenue",
+      "type": "number"
+    }
+  ]
+}

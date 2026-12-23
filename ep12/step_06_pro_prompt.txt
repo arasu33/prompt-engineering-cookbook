@@ -1,0 +1,4 @@
+Validate the input CSV against a strict schema requiring non-null
+values for 'name' and 'city'. If a field is empty or null, default
+it to an empty string but preserve the column count. Output valid
+JSON with keys matching the header row exactly.
