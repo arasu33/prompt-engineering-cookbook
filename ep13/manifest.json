@@ -1,0 +1,81 @@
+{
+  "episode": 13,
+  "topic": "Scratchpad Reasoning Fields Before Final Answers",
+  "ig_keyword": "THINK",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep13",
+  "step_count": 8,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Naive Text Drift",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Vague text invites prose; strict JSON keys force structure."
+    },
+    {
+      "step": 2,
+      "title": "Delimiter Isolation",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Scratchpad fields isolate reasoning from final schema output."
+    },
+    {
+      "step": 3,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Raw JSON constraints eliminate markdown wrappers and filler."
+    },
+    {
+      "step": 4,
+      "title": "Sentinel Boundary Enforcement",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Sentinel tags force structural isolation of reasoning fields from final answers reliably."
+    },
+    {
+      "step": 5,
+      "title": "Deterministic AST Schema Locking",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Explicit schema definitions prevent hallucinated fields and ensure deterministic output structures."
+    },
+    {
+      "step": 6,
+      "title": "Verification Contract Validation",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Verification contracts ensure mathematical and logical correctness before final response emission."
+    },
+    {
+      "step": 7,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Null guards ensure data integrity by rejecting incomplete payloads before any processing logic is applied."
+    },
+    {
+      "step": 8,
+      "title": "Production Python API Integration",
+      "system_prompt_file": "step_08_system_prompt.txt",
+      "pro_prompt_file": "step_08_pro_prompt.txt",
+      "verified_output_file": "step_08_verified_output.txt",
+      "verifier_file": "verify_step_08.py",
+      "takeaway": "Production APIs must enforce strict schema contracts at the gateway to prevent downstream processing errors from bad data."
+    }
+  ]
+}

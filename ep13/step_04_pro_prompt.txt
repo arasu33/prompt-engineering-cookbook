@@ -1,0 +1,4 @@
+Input: {"id": 1, "val": 99}.
+Output start tag: <reasoning>
+Output end tag: </reasoning>
+Final JSON must be inside tags only.

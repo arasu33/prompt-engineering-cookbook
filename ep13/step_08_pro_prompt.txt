@@ -1,0 +1,3 @@
+Accept only valid JSON payloads matching the schema. Reject all
+non-JSON or malformed requests immediately. Return structured error
+codes for invalid inputs.

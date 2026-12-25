@@ -1,0 +1,2 @@
+Validate strict presence of 'name' and 'age' keys. Reject requests
+with null or missing fields. Return error JSON if validation fails.

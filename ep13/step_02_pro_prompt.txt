@@ -1,0 +1,3 @@
+Use scratchpad for thoughts, then JSON
+{"status":"timeout","retry_count":3}. Input: Gateway timeout after
+three retries.

@@ -1,0 +1,3 @@
+Input: {"id": 1, "val": 99}.
+Output JSON schema: {"user_id": int, "status": str}.
+Do not add extra fields or comments.

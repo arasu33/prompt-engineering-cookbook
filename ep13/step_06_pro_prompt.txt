@@ -1,0 +1,4 @@
+Input: numbers [5, 3].
+Constraint: Sum must equal 8.
+Output JSON: {"sum": int, "verified": bool}.
+Set verified to true only if sum is correct.

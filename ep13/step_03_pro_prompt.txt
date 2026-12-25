@@ -1,0 +1,2 @@
+Output raw JSON {"status":"timeout","retry_count":3} ONLY. Input:
+Gateway timeout after three retries.
