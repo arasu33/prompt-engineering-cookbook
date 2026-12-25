@@ -1,0 +1,2 @@
+Analyze input: 'API 504 timeout'. Output strict JSON keys:
+severity, team. Input text: 'Gateway timeout after 3 retries.'

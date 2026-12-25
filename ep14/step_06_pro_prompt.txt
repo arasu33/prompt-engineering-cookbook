@@ -1,0 +1,3 @@
+Process sales data. If input is null or empty, return JSON:
+{"status": "no_data", "message": "Input missing"}. Otherwise
+summarize.

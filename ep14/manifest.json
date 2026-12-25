@@ -1,0 +1,72 @@
+{
+  "episode": 14,
+  "topic": "Prompt Decomposition: Extract, Verify, Format Templates",
+  "ig_keyword": "SPLIT",
+  "storefront_url": "https://github.com/arasu33/prompt-engineering-cookbook?utm_source=instagram&utm_medium=dm_pack&utm_campaign=ep14",
+  "step_count": 7,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Vague Ticket Summary",
+      "system_prompt_file": "step_01_system_prompt.txt",
+      "pro_prompt_file": "step_01_pro_prompt.txt",
+      "verified_output_file": "step_01_verified_output.txt",
+      "verifier_file": "verify_step_01.py",
+      "takeaway": "Typed keys stop prose drift."
+    },
+    {
+      "step": 2,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_02_system_prompt.txt",
+      "pro_prompt_file": "step_02_pro_prompt.txt",
+      "verified_output_file": "step_02_verified_output.txt",
+      "verifier_file": "verify_step_02.py",
+      "takeaway": "Schema locks field types."
+    },
+    {
+      "step": 3,
+      "title": "Schema Enforcement",
+      "system_prompt_file": "step_03_system_prompt.txt",
+      "pro_prompt_file": "step_03_pro_prompt.txt",
+      "verified_output_file": "step_03_verified_output.txt",
+      "verifier_file": "verify_step_03.py",
+      "takeaway": "Explicit schema definitions force deterministic output structures for API integration."
+    },
+    {
+      "step": 4,
+      "title": "Verification Contract",
+      "system_prompt_file": "step_04_system_prompt.txt",
+      "pro_prompt_file": "step_04_pro_prompt.txt",
+      "verified_output_file": "step_04_verified_output.txt",
+      "verifier_file": "verify_step_04.py",
+      "takeaway": "Internal validation contracts ensure logical consistency before generating final responses."
+    },
+    {
+      "step": 5,
+      "title": "Multi-Input Edge Stress Test",
+      "system_prompt_file": "step_05_system_prompt.txt",
+      "pro_prompt_file": "step_05_pro_prompt.txt",
+      "verified_output_file": "step_05_verified_output.txt",
+      "verifier_file": "verify_step_05.py",
+      "takeaway": "Strict schema isolation prevents context bleeding in multi-topic scenarios."
+    },
+    {
+      "step": 6,
+      "title": "Boundary and Null Guard",
+      "system_prompt_file": "step_06_system_prompt.txt",
+      "pro_prompt_file": "step_06_pro_prompt.txt",
+      "verified_output_file": "step_06_verified_output.txt",
+      "verifier_file": "verify_step_06.py",
+      "takeaway": "Explicit null handling prevents the model from fabricating data for empty inputs."
+    },
+    {
+      "step": 7,
+      "title": "Production Python Integration Recap",
+      "system_prompt_file": "step_07_system_prompt.txt",
+      "pro_prompt_file": "step_07_pro_prompt.txt",
+      "verified_output_file": "step_07_verified_output.txt",
+      "verifier_file": "verify_step_07.py",
+      "takeaway": "Production code requires explicit type assertions and structured JSON returns."
+    }
+  ]
+}

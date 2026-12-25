@@ -1,0 +1,3 @@
+Analyze these inputs strictly: Topic A is 'API Commerce', Topic B
+is 'AI Workflows'. Output valid JSON with keys 'topic_a' and
+'topic_b'. Ignore all other text.

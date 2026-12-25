@@ -1,0 +1,3 @@
+def handle_chat(req):
+assert isinstance(req, dict)
+return {"result": "e-commerce trends", "format": "json"}

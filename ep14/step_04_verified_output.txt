@@ -1,0 +1,1 @@
+{"valid": false, "reason": "Input text is missing or empty."}
